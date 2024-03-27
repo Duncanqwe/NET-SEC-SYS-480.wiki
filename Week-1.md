@@ -90,4 +90,9 @@ echo -n > /etc/machine-id
 rm /var/lib/dbus/machine-id
 ln -s /etc/machine-id /var/lib/dbus/machine-id
 ```
-
+* To pull script wget from the github page
+* After you run the script reboot
+* CDROM aka CD/DVD change to host device > base snapshot > Network adapter 480-wan > power on
+* Set up new sudo user & hostname > change to that user
+* Set up static IP
+> * Manual > IP 10.0.17.100/24 | gateway 10.0.17.2 | dns 10.0.17.2 | 480.local
